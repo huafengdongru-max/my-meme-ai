@@ -1,0 +1,7 @@
+{
+  "name": "MemeMagic AI",
+  "description": "An AI-powered meme generator that suggests context-aware, hilarious captions based on your images using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
